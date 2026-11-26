@@ -1,0 +1,6 @@
+{
+  "name": "yCloud",
+  "description": "Çocuklar için güvenli, ekran kilitli ve YouTube Kids tarzı yerel video oynatıcı uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
